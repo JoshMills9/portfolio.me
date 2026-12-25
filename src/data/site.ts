@@ -17,6 +17,12 @@ export const award = {
   video: 'https://www.instagram.com/reel/DgsjZZ9sYux/',
 };
 
+// A certificate for taking part, so do not describe it as a win.
+export const certificate = {
+  title: 'NASA Space Apps Challenge 2026',
+  detail: 'I took part in NASA\'s global hackathon in November and earned the Galactic Problem Solver certificate for outstanding participation.',
+};
+
 export const stack = [
   ['Interfaces', 'React Native, Expo, Next.js, HTML, CSS'],
   ['Languages', 'TypeScript, JavaScript, Java'],
