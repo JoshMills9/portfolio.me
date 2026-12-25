@@ -300,6 +300,8 @@ const wall = [[welcome, adaHome, reports, progress], [challenge, home, accounts,
   .profile-copy .cert h3 + p { margin-top: 6px; color: #505050; font-size: 1.0625rem; line-height: 1.5; letter-spacing: 0; text-wrap: pretty; }
   @media (max-width: 1050px) { .cert { grid-template-columns: minmax(0, 1fr); } .cert > div:last-child { padding: 0 6px 10px; } }
   @media (hover: hover) and (prefers-reduced-motion: no-preference) {
+    .profile a.shot img { transition: scale .7s var(--ease); }
+    .profile a.shot:hover img { scale: 1.05; }
     .cutout img { transition: scale .7s var(--ease); transform-origin: 50% 100%; }
     .profile-photo:hover .cutout img { scale: 1.04; }
   }
