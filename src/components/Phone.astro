@@ -1,0 +1,5 @@
+---
+import { Image } from 'astro:assets';
+const { screen, sizes = '(max-width: 760px) 50vw, 20vw', eager = false } = Astro.props;
+---
+<div class="phone"><Image src={screen.src} alt={screen.alt} widths={[260, 420, 640, 860]} sizes={sizes} quality={82} loading={eager ? 'eager' : 'lazy'} /></div>

@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.astro/
+.env*
+.DS_Store
+
+# Local only: agent notes and design drafts
+AGENTS.md
+design/
